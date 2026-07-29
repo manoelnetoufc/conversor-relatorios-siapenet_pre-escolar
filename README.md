@@ -115,9 +115,7 @@ automacao-beneficiarios-pre-escolar/
 - Nomes muito longos podem aparecer truncados no PDF — isso é uma limitação do próprio
   relatório de origem (largura fixa de coluna), não do script.
 - Alguns relatórios têm códigos de SEQ além de 0 e 6 (ex.: 1, 7, 8, observados no
-  Auxílio-Transporte). O significado exato desses códigos não é conhecido; o script
-  simplesmente os descarta por filtrar apenas SEQ=0, que é o comportamento desejado
-  até onde foi validado.
-- Para o Auxílio-Alimentação, os 4 casos com valor fora das duas faixas conhecidas
-  (812,72; 108,36; 325,09) foram tratados como pró-rata por decisão do usuário — não
-  há confirmação oficial de que sejam realmente admissão/desligamento no meio do mês.
+  Auxílio-Transporte). O script simplesmente os descarta por filtrar apenas SEQ=0, 
+  que é o comportamento desejado até onde foi validado.
+- Para o Auxílio-Alimentação, os casos com valor fora das faixas conhecidas serão
+  tratados como "pró-rata" por padrão.
